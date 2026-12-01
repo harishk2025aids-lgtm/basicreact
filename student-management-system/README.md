@@ -35,7 +35,7 @@ Open a terminal in `backend` and create a `.env` file:
 
 ```env
 PORT=5000
-MONGO_URI=mongodb://127.0.0.1:27017/user_api
+MONGODB_URI=mongodb://127.0.0.1:27017/user_api
 CLOUDINARY_CLOUD_NAME=your_cloud_name
 CLOUDINARY_API_KEY=your_cloudinary_api_key
 CLOUDINARY_API_SECRET=your_cloudinary_api_secret
@@ -49,8 +49,6 @@ Install and start the backend:
 npm install
 npm start
 ```
-
-The supplied backend package uses `nodemon` in its start script. If it is not installed, run `npm install --save-dev nodemon` once, or start with `node server.js`.
 
 ## 2. Start the React frontend
 
